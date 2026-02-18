@@ -1,0 +1,5 @@
+com/example/demo/DemoApplication.class
+com/example/demo/GenerateWebhookRequest.class
+com/example/demo/GenerateWebhookResponse.class
+com/example/demo/FinalQueryRequest.class
+com/example/demo/WebhookService.class
